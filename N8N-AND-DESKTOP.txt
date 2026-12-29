@@ -1,0 +1,110 @@
+JARVIS 7.1  |  Windows 11
+
+START HERE
+Read FIRST-STEPS.txt for installation. Run Connect-n8n.cmd only from the
+installed folder with .venv. The desktop tools work without n8n.
+For sample commands use Operations > Command studio > Edit in chat.
+Use the keyboard first, then repeat by voice with Hey Jarvis.
+Run one command at a time. Approve only after checking the target.
+
+A. WINDOWS CONTROLS
+1. Open Practice.html in Brave or Edge. Use a single visible tab with
+   that title. Place it beside JARVIS. Do not minimize it.
+2. In JARVIS Settings choose Automatic and enable Launch and manage apps,
+   Web search and browsing, Screen and window inspection, and Typing,
+   buttons and device controls. Save changes.
+3. Type Scan text boxes in Jarvis Practice
+   Find First example and Second example. Use their actual box numbers.
+   Windows may show other fields or no accessible controls at all.
+4. If the example fields are numbered 1 and 2, run these separately.
+
+   Click box 1
+   Type in box 1 Hello from Jarvis
+   Select box 1
+   Copy box 1
+   Paste into box 2
+
+   Compare the two values. The paste asks again to show the actual text.
+   For a partial selection use Copy selection from box 1 if supported.
+   Click box means focus. Select uses the UI Automation Text pattern.
+   Copy box reads the whole field even if selection is unsupported.
+   Paste and Type require an empty field. Append to box 2 more text
+   adds literal text at the end. It does not insert a leading space.
+   Use short non-sensitive text only. Copy replaces your Windows clipboard.
+   Clipboard history, cloud sync and web pages can retain or transmit text.
+   JARVIS does not intentionally submit the form. Pages may auto-save.
+5. For buttons use a separate scan. Run Scan window Jarvis Practice
+   then find Show more. Use Click button 3 if its number is 3, or use
+   Click Show more. Look for Click received. Button invocation can be
+   unverified, so check before repeating.
+6. To transfer text, copy first, then scan the destination window,
+   e.g. Scan text boxes in Notepad. Use an empty editor. If the title,
+   tab, text control list or identities change, scan again. A scan lasts
+   3 minutes. If the browser cannot expose a field, use manual Ctrl+C
+   and Ctrl+V. For Notepad try Open Notepad and write Hello.
+   Avoid financial, sign-in, private and password windows. Detection is
+   incomplete. A scan may show labels in the conversation. Stop with
+   Ctrl+Alt+J if registered, or the Stop button.
+
+B. CONNECT n8n
+Use a trusted running n8n instance. If you do not have one, use the
+installation guide at https://docs.n8n.io/hosting/ or your n8n Cloud
+workspace. Local n8n must stay running. This ZIP does not install n8n.
+
+1. In n8n create a workflow, open the menu and import Jarvis-Format.json
+   from this folder. This sample uppercases text only. It uses no Google
+   credentials or AI. Inspect both nodes before publishing.
+2. In Webhook check POST, path jarvis-format, Authentication Header Auth,
+   and response using Respond to Webhook. Create a Header Auth credential.
+   Enter X-Jarvis-Key as the header Name. For Value use a unique random
+   32-character or longer secret from your password manager. Save. Do not
+   use an n8n API key, login password or Google token. Do not share it.
+3. Save and publish or activate. Copy the Production URL. Test URLs
+   expire and are rejected. Example for a local default installation
+   http://localhost:5678/webhook/jarvis-format
+   A remote instance must use HTTPS. Standard /webhook/ paths only.
+   Do not expose a local server publicly. If the node version does not
+   import, create a new Webhook node with the above settings, then a
+   Respond to Webhook node. Choose JSON and Expression mode. Use
+   {{ { ok: true, requestId: $json.body.requestId, result: String($json.body.text || '').trim().toUpperCase() } }}
+   Check execution retention. Older versions may record auth headers.
+4. Quit JARVIS. Double-click Connect-n8n.cmd. Enter these items in order.
+   Short name      format
+   URL             paste the Production URL
+   Description     Converts my sample text to uppercase
+   Key             paste only the secret value (hidden) and press Enter
+   Confirm         Y and Enter
+   Reopen Start.cmd. Select Automatic with Web search and browsing on.
+5. Type List n8n workflows. Then Run n8n format with Hello from Jarvis
+   Approve once. Expected result HELLO FROM JARVIS.
+   If HTTP 401 or 403, check Header Auth name and value. For 404 check
+   production URL, POST and publication. A timeout may still mean a run
+   started. Inspect the destination and n8n Executions before retrying.
+   The example disables execution storage. If debugging, use dummy data.
+6. To remove a connection, run Connect-n8n.cmd with the same name, confirm
+   removal, then unpublish or revoke the credential in n8n as needed.
+
+C. YOUR OWN WORKFLOWS
+Register another reviewed workflow under another short name. JARVIS sends
+POST JSON with requestId and text plus X-Jarvis-Key and Idempotency-Key.
+Example command: Run n8n study with Unit 2 operating systems
+Use the Webhook body.text for data. Keep body.requestId through later
+nodes. Reject duplicate IDs before side effects. After verifying the
+result, respond with JSON containing ok true, matching requestId and a
+short result string. A matching reply confirms acknowledgment only.
+JARVIS never executes instructions from the response. No automatic retry.
+A fresh user request has a new ID. Stop cannot retract a submitted job.
+Configure Gmail, Drive or other credentials inside n8n separately. Use a
+fixed destination and input validation. For sending, show exact recipients
+and contents and require a separate approval inside n8n before dispatch.
+Do not register payment, arbitrary shell or unrestricted AI workflows.
+A webhook can do whatever its published nodes allow. JARVIS cannot
+inspect or enforce downstream permissions. Verify changes before each run.
+Store no secrets in workflow descriptions, voice commands or chat.
+Profiles use Windows DPAPI for this user. Other programs running under
+that Windows account may still access them.
+
+TEST COVERAGE
+Automated tests use a local HTTP receiver and fake controls. No actual
+Windows device, account, browser accessibility tree or live n8n server
+was available. Try the two sample exercises before real data.

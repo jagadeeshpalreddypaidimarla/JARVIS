@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Jarvis Practice</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'">
+<style>
+body{background:#091622;color:#edfaff;font:18px/1.5 system-ui;max-width:620px;margin:6vh auto;padding:25px}
+small,output{color:#60eff5;letter-spacing:2px}label{display:block;margin-top:1em}
+input,button{display:block;background:#112939;border:1px solid #46869e;color:white;font:inherit;padding:12px 18px;border-radius:9px;margin:6px 0 22px}
+input{width:90%}button{color:#031a29;background:#64ebf5;cursor:pointer}
+</style>
+<small>JARVIS / 7.1</small><h1>Practice text controls</h1>
+<p>Use sample text only. This page makes no network requests. Refresh to reset.</p>
+<label>First example<input autocomplete="off" aria-label="First example"></label>
+<label>Second example<input autocomplete="off" aria-label="Second example"></label>
+<button onclick="document.querySelector('output').textContent='Click received'">Show more</button>
+<output aria-live="polite">Waiting for a click</output></html>

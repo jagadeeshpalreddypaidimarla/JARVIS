@@ -1,0 +1,64 @@
+FIRST TEST  /  JARVIS 4
+
+1. Click Cancel on an incorrect transcript. Quit older JARVIS versions.
+   Follow START-HERE.txt to install. Look for Test mic on the Assistant tab.
+2. When Whisper is listening, click Test mic once and say Open Calculator.
+   Wait five seconds plus transcription time. This test only prints what
+   it heard. It will not launch Calculator. No audio file is saved.
+3. Almost silent? Use Settings > Microphone. Select the laptop microphone
+   you tested in Windows. Select English and Save changes. Check Windows
+   microphone permissions, hardware mute and the level bar. Test again.
+4. Good sound but wrong words? Turn off hands-free follow-ups, speak near
+   the microphone and test again in a quiet room. For a larger model,
+   quit JARVIS, run Setup-Accuracy.cmd, press Y and wait for the download.
+   Run Start.cmd. Whisper small can be slower. Setup-Voice.cmd restores
+   base. Neither model guarantees correct results.
+5. When the test is accurate, click Talk once and say Open Calculator
+   without the wake phrase. Then try Hey Jarvis, open Notepad.
+   If the first works but the second fails, use Ctrl + Alt + Space when
+   registered. Type the same request to check the action independently.
+   For unwanted activity press Stop or Ctrl + Alt + J when available.
+
+APPS AND WEBSITES
+
+- Try Open Brave, Open WhatsApp, Open Google Drive or Open example.com.
+  A public HTTPS site can be opened in the default browser. Sign in
+  yourself. A task may need a review even after voice recognition.
+- For a packaged Windows app try Open store app Photos, using its exact
+  display name. For another desktop application run Add-App.cmd. Select
+  the trusted main .exe under Program Files or %LOCALAPPDATA%\\Programs, type a short new alias such
+  as Music and confirm the path. Then say Open my app Music. Updates can
+  change the executable hash and require a new registration. No scripts
+  or command line parameters. Registered apps run with your user rights.
+- To interact with an already open app or site, keep the target visible.
+  Close extra windows of that app. Type List windows. Say Scan window Brave
+  or use a unique part of the title. Check the window, then approve.
+  Only supported controls appear. On an ordinary public search page, if
+  the results say "2. Field - Search", say Fill field two with Networks.
+  Read the approval and check the target. No Enter or Submit is sent.
+  Scan again before a second action. If "3. Button - Search" appears,
+  say Press button three. Numbers are examples. Never guess a number.
+- This uses Windows UI Automation with an approximate three-minute scan
+  lifetime. Window, process, title and control identities are rechecked.
+  Every write requires on-screen approval, Automatic mode, and screen,
+  controls, web and app permissions. Empty, named, writable fields only.
+  Navigation, playback, search and zoom buttons are supported selectively.
+  A page may send data as soon as a field changes. Control labels can be
+  misleading. Avoid private, financial, login, admin and untrusted pages.
+  No generic Send, Submit, deletion, installation or checkout button.
+  If controls are unavailable, perform the remaining steps manually.
+- Screen reading alternatives include Read visible text, Read my screen
+  with Tesseract and Describe my screen with a local vision model.
+
+CONTACTS
+
+Run Contacts.cmd. Type Varma or another unique name, then international
+phone digits including country code, and/or an email. Press Enter to skip
+one field. Review and save. Contacts are plain text in
+%LOCALAPPDATA%\JarvisDesk\contacts.json. Registered app paths and hashes
+are in my-apps.json there. Remove an unwanted record with JARVIS closed.
+Say WhatsApp Varma saying Hi to prepare a personal draft. This opens a
+wa.me link with the number and text in the URL, which can enter history.
+Check the recipient and press Send in WhatsApp yourself. Business sending
+requires a separate API setup in docs/Commands.md. For Gmail and Drive
+read GOOGLE-SETUP.txt. There is no universal automatic sender.

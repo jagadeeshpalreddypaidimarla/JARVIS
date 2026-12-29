@@ -1,0 +1,76 @@
+Open FIRST-STEPS.txt for JARVIS 7.1. For a fresh installation use the instructions below.
+
+After installation open APPS-AND-VOICE.txt for the 5-second microphone
+test, app registration, website fields and contacts. Google is optional.
+
+1   Close the old version
+    Click Quit JARVIS at the bottom of its window. If hidden, click the
+    up arrow beside the clock, right-click the J icon and choose Quit.
+    The X usually just hides it. Leave the old folder as a backup.
+
+2   Extract
+    In Downloads right-click Jarvis7.1.zip > Extract All > Browse.
+    Choose a fresh local folder under your user account. Click Extract.
+    Open JARVIS-7.1. In Explorer choose View > Show > File name extensions.
+    You should see Install-and-Start.cmd, app.py and a jarvis folder.
+
+3   Install once, connected to the internet
+    Use Python 3.12 64-bit with the launcher. If setup cannot find it,
+    install from https://www.python.org/downloads/windows/ and try again.
+    Double-click Install-and-Start.cmd as a normal user. Review the setup
+    notice. Press Y to install packages and enable background listening.
+    Leave the window open while it downloads Whisper and runs tests.
+    Press Y for Desktop and Start menu shortcuts. If asked to repoint an
+    existing JARVIS startup link, type Y and press Enter. Choose Y at the
+    sign-in question if you want it to start after you log into Windows.
+    Optional Ollama questions can be answered N for the first test.
+    If it fails, read the first error. Do not disable Windows security.
+    Use the NEW JARVIS 4 shortcut. If missing, run Repair-Shortcuts.cmd.
+    Start.cmd also opens the app. Moving the folder may break the
+    virtual environment. Reinstall in the final location if you move it.
+
+4   Test one thing at a time
+    A. Type Open Calculator and press Enter. Check the actual window.
+       If this fails, run Check-Windows.cmd. Fix the app launch first.
+    B. Press Windows + I > System > Sound > Input. Select the built-in
+       microphone or headset. Open its properties and run the mic test.
+       Check the keyboard mic mute key and input level. Then go to
+       Privacy & security > Microphone. Enable microphone access, app
+       access and access for desktop apps.
+    C. In JARVIS click Resume listening if paused. Wait for Whisper.
+       Open Settings > Microphone. Pick the mic you tested. Choose
+       English, set Noise threshold to 7, turn Hands-free follow-ups
+       off and click Save changes. Wait for Listening again.
+       Go back to Settings and watch the bar as you speak.
+       Flat bar? Try another input or Windows default and save again.
+       Windows Speech fallback uses Windows default. For full input
+       selection, quit, run Setup-Voice.cmd and start again.
+    D. Click Assistant > Talk once. Say "Open Notepad" within 10 seconds.
+       No wake word is needed. Ctrl + Alt + Space also works if shown.
+       Look at the YOU line. Cancel any approval with incorrect text.
+       If your voice is quiet, try threshold 5. If fan noise triggers it,
+       raise the threshold. Use headphones to avoid speaker feedback.
+    E. Wait until quiet and say "Hey Jarvis, open Calculator" in one
+       sentence. If only Talk once works, use it while testing the
+       wake phrase. You can also say "Hey Jarvis" then wait for a cue.
+    F. Click Hide to tray. Say "Hey Jarvis, show dashboard".
+       If it stays hidden, double-click the new JARVIS 4 shortcut.
+
+5   Daily use and stopping
+    Try "Hey Jarvis, open Brave" or "Hey Jarvis, find my latest PDF".
+    Type help for the list. Read docs/Commands.md for exact phrases.
+    Stop or Ctrl + Alt + J (when registered) mutes and cancels pending
+    work. Voice stop can be delayed. A sent request cannot be withdrawn.
+    Resume manually from the tray or dashboard. Quit exits the process.
+    Stop persists across restarts. Sign-in starts only if enabled and
+    listening was left on. Anyone nearby may issue voice commands.
+    Stop before leaving the laptop. Keep awake while listening is optional,
+    uses extra power and only requests prevention of automatic idle sleep.
+    The assistant cannot listen during actual sleep or when powered off.
+
+6   Optional features
+    Read README.md for local AI, screen OCR, privacy and troubleshooting.
+    If an AI request gives 404, open Ollama, quit JARVIS, then run
+    Setup-Local-AI.cmd or select an installed text model in Settings.
+    For WhatsApp, WinGet and app controls see docs/Commands.md.
+    No payments. Never include passwords, PINs or tokens in commands.

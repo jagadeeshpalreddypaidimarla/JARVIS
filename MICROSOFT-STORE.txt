@@ -1,0 +1,52 @@
+JARVIS 7.1   /   MICROSOFT STORE AND INSTALLED APPS
+
+After updating, start from the installed folder and check Voice interface V7.1.
+In Settings enable Apps. To look online, allow web access and set Connection
+to Automatic. Click Save changes. Commands work by typing or after Hey Jarvis.
+
+ALREADY INSTALLED
+  List installed apps
+  List Microsoft Store apps
+  Open app LinkedIn
+  Open Store app Photos
+  Open Spotify from Microsoft Store
+
+List Store apps shows packaged Windows applications, including built-ins.
+Some apps distributed through Microsoft Store use regular desktop installers.
+Look under List installed apps too. Open app checks installed programs locally
+and asks you to confirm the matched target. An open request never installs.
+If names are similar, check the displayed app name and ID or path first.
+Use Save app alias Jobs for LinkedIn to give an installed app a shorter name.
+
+LOOKING FOR A NEW APP
+  Open Microsoft Store
+  Search Microsoft Store for Spotify
+  Install and open Spotify from Microsoft Store
+  Download WhatsApp from Microsoft Store
+
+Substitute the exact published name. Try a search first to check the name,
+publisher and price. Only approve free apps you trust. If the search shows
+several names, use the exact one or type Install and open followed by the
+Store product ID shown by JARVIS. Guessing is disabled for installations.
+For an existing supported WinGet command like Install VLC, add from
+Microsoft Store to request the Store source explicitly.
+
+1. Approve the search to send your query to Microsoft's Store.
+2. For a single compatible result review the product, ID and publisher.
+   Approve only after checking the listing. Cancel if uncertain or paid.
+3. Wait for WinGet to finish. Windows may request your attention. JARVIS
+   does not enter passwords, pay, accept terms, bypass prompts or upgrade
+   an existing app. Stop cannot undo work Windows already started.
+4. If the app is verified as installed, Install and open requests a separate
+   launch approval. Check the local name and target before approving.
+5. If Windows opens Store instead, check Start first for a previous install.
+   Verify the listing and choose Get or Install yourself for a trusted free
+   app. After it finishes say Open app followed by its installed name.
+   A Store window request alone is always reported as unverified.
+
+WinGet needs Windows App Installer and the msstore source. If it cannot search,
+double-click Check-Store.cmd in the installed folder. It offers one test search
+and lets you review any terms yourself. No packages are installed by this check.
+Non-English WinGet output, missing publisher, changed product metadata, app
+licences, regional restrictions or different installation IDs can require a
+manual check. No automatic download or execution from third-party sites.

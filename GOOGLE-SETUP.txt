@@ -1,0 +1,50 @@
+OPTIONAL GOOGLE CONNECTION  /  JARVIS 6
+
+For opening websites, skip this setup. Try Open Gmail, Open Google Drive,
+Open WhatsApp, Open Google Docs or Open https://www.python.org/ directly.
+
+For Gmail search and sending, or Drive search and creation, connect your
+own account locally. This uses Google's APIs. No account is preconnected.
+Do not send anyone your client JSON file, passwords, tokens or codes.
+
+1. Open https://console.cloud.google.com/ and create or select a project.
+   In APIs & Services > Library, enable the APIs you need from Gmail API,
+   Google Drive API and Google Calendar API.
+2. In Google Auth Platform, use Get started if shown. Set the app name
+   and your contact email. For a personal project choose External and
+   Testing, then add your own Google address under Audience > Test users.
+   Only connect an account you control. Managed accounts may block this.
+3. Under Data Access choose the scopes for the service you want.
+   Mail needs gmail.readonly and gmail.send. This allows reading mail
+   and sending as you. Drive needs drive.metadata.readonly and drive.file
+   for metadata search and access to files created or opened by this app.
+   For read-only Google Calendar use calendar.readonly.
+   The scope prefix is https://www.googleapis.com/auth/
+4. Under Clients > Create client choose Desktop app. Download its JSON
+   and rename it client_secret.json. Place it beside Connect-Google.cmd.
+   Keep this folder private. Never share your configured installation.
+5. Close JARVIS. Open Connect-Google.cmd. Press Y for dependencies.
+   Type mail, drive or calendar and press Enter. Review account and permissions
+   in your browser. Only proceed for your own client and expected scopes.
+   Return to the command window, verify the address and type Y to save.
+   Run separately for the other service. One account per service.
+6. Open Start.cmd. In Settings use Automatic and allow web access.
+   Try Check Google Calendar, Check my email, Search Gmail for exams, List Drive files,
+   Search Drive for notes, Create Drive folder College or
+   Create Google Doc Revision with My exam is on Monday.
+   Search shows a limited set. Drive file contents are not downloaded.
+   Gmail results show up to five senders, subjects and available snippets.
+7. For email, run Contacts.cmd and enter a name and email address.
+   Try Email Varma saying I will call later. The subject is Message.
+   Check the sender, recipient and message in the approval. Choose Cancel
+   for practice. Approve once submits a real email. No automatic retries.
+   Always check Sent or Drive before repeating an interrupted request.
+8. Authorization is encrypted with Windows DPAPI under the current user.
+   Other processes running as you may still access your data. Re-run
+   Connect-Google.cmd, select the service and confirm local removal to
+   disconnect. Revoke the grant in https://myaccount.google.com/connections
+   as well. Reconnect if testing grants expire or your account changes.
+
+Reference
+https://developers.google.com/workspace/gmail/api/quickstart/python
+https://developers.google.com/workspace/drive/api/guides/api-specific-auth

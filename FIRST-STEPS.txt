@@ -1,0 +1,65 @@
+JARVIS 7.1   /   WINDOWS 11                         READ THIS FIRST
+
+UPGRADE ONCE FROM 4, 4.1, 4.2, 5, 6, 6.1, 6.2, 6.3, 6.4 OR 7.0
+1. Click Quit JARVIS. If hidden, look under the small arrow near
+   the clock and right-click JARVIS > Quit JARVIS. X usually hides it.
+2. Right-click Jarvis7.1.zip > Extract All. Use a NEW folder.
+3. Open JARVIS-7.1 > Update-to-7.1.cmd. Select your OLD installation folder
+   containing Start.cmd and .venv. Press Y and Enter. The updater backs
+   up originals. If an edited file is detected, keep the old folder and
+   install separately. Never merge the two folders by drag and drop.
+4. After Update verified, open Start.cmd in the OLD folder. Look for
+   Voice interface · V7.1. The JARVIS 4 shortcut name remains for compatibility.
+   You do not need to install old updates one by one.
+5. For a first installation only, double-click Install-and-Start.cmd
+   in JARVIS-7.1 instead. See START-HERE.txt for Python and setup details.
+
+LISTEN WHILE I WORK
+1. Open the dashboard once. In Settings click Enable sign-in start if
+   it is off. If the button says Disable sign-in start, it is already on.
+2. Choose your microphone and English. Turn on speech for replies.
+   Leave hands-free follow-ups off for the first test. Click Save changes.
+   Click Resume listening if paused. Wait for Listening and Speech on.
+3. Calibrate mic listens for five seconds. Pause one second, say Open
+   Calculator once, then wait. It never executes the command. A match
+   adjusts the listening gain until the microphone restarts.
+   In Talk once, say Open Calculator. Now click Hide to tray. If the tray
+   is unavailable, minimize the window instead of closing it.
+4. Switch to Brave or another app. Say Jarvis. Wait for Yes, then ask
+   What time is it? Or say Hey Jarvis, check my laptop performance.
+   Say Hey Jarvis, background status to check the tray and sign-in status.
+   Keep the laptop awake, signed in and unlocked. Use headphones if
+   speaker feedback interferes. Approvals can bring the dashboard back.
+5. Ctrl + Alt + Space is the Talk once fallback if registered. To restore
+   the window say Hey Jarvis, show dashboard or double-click Start.cmd.
+   Start-in-Tray.cmd starts a listening session in the tray when voice was
+   left on. When paused it opens the dashboard so you can resume.
+6. Stop or Ctrl + Alt + J when registered mutes voice, cancels work and
+   ends the monitor, preview and website watch. Stop survives a restart.
+   Quit exits until reopened or next enabled sign-in. The microphone
+   cannot wake a sleeping, hibernating or powered-off laptop. Keep awake
+   is optional and consumes extra power. Anyone nearby can issue speech.
+   Stop before leaving your computer.
+
+OPTIONAL MODULES
+- Setup-Voice.cmd restores Whisper base. Setup-Accuracy.cmd selects a
+  larger, potentially slower model. Run with JARVIS closed.
+- For AI features, install and open Ollama, then run Setup-Local-AI.cmd.
+  Choose the optional vision model for screen explanations. Tesseract
+  is needed for Read my screen. See README.md.
+- Setup-Office.cmd adds PowerPoint support. Requires internet once.
+- GOOGLE-SETUP.txt, MESSAGING.txt and DESKTOP-APPS.txt cover accounts,
+  contacts and apps. Never paste keys or passwords into chat.
+- Open V6-COMMANDS.md and FEATURES.md in Notepad. The V5 guide still
+  covers earlier commands. Start in Operations with Self check.
+
+OPTIONAL SPEED SETTING
+Open Settings > Intelligence. Select qwen2.5:3b as the local text model.
+Enable Preload local AI at startup and click Save changes. Check the
+preload status in Settings. This requests local loading once on enable
+and again at startup. Main text requests extend the idle period to 30
+minutes. Turn it off if other apps need more RAM. Already loaded models
+may remain until Ollama releases them. No change to speech recognition.
+
+MICROSOFT STORE
+Open MICROSOFT-STORE.txt for search, install and launch commands.

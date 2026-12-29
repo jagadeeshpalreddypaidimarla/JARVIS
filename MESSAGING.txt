@@ -1,0 +1,63 @@
+JARVIS 4.1  |  MESSAGING UPDATE
+
+1. Quit JARVIS using Quit JARVIS or the tray menu. X may only hide it.
+2. Extract this package into a NEW folder. Open Update-V4.cmd. In the
+   folder picker select your OLD JARVIS-4 folder containing Start.cmd.
+   Confirm Y. Existing source files are backed up before replacement.
+   No need to reinstall the voice model. Reopen the old Start.cmd.
+   If you have no working V4, use Install-and-Start.cmd in this new
+   folder instead. Do not run two versions at the same time.
+3. In that installation open Contacts.cmd. Enter Manoj, phone digits
+   with country code, and an email if available. Press Enter to skip
+   an unused field. Review and type Y. Names are local aliases, not
+   imported from WhatsApp or your phone. Use different aliases for
+   people with similar names. For a missing field on an existing alias
+   add another unique alias. Test with your own address or number first.
+4. In Settings choose Automatic and enable web and application access.
+   Click Talk once and say Send Hi to Manoj on WhatsApp. Or say
+   Hey Jarvis, email Manoj saying I will call you tomorrow.
+   Typed requests also work. A number in international format or an
+   email can replace a name. Type numbers and addresses for accuracy.
+5. Check the recipient, sender, channel and full text on screen. Choose
+   Cancel for the first test. Never approve an incorrect transcript.
+   For Whisper voice requests wait until JARVIS finishes speaking.
+   Say Hey Jarvis, confirm followed by the THREE words in this review.
+   The phrase changes each time and expires in two minutes. Anyone who
+   sees it and speaks near the microphone could approve. In shared
+   spaces mute the microphone and type instead. Typed requests and
+   Windows Speech fallback use the Approve once button. Say Hey Jarvis,
+   stop to cancel and mute, or use Ctrl + Alt + J if registered.
+
+PERSONAL WHATSAPP
+The review says Open personal WhatsApp draft. Approval passes the
+number and message to wa.me in the URL. It may appear in browser
+history. Choose Continue to chat or open the app if asked. Verify
+the account, chat and text, then press Send yourself. For a hands-free
+click use Windows 11 Voice Access, Show numbers, then Click followed
+by the number beside Send. Do not guess. No automatic personal send.
+Draft WhatsApp to Manoj: Hi always uses this path, even in Business mode.
+
+GMAIL
+Follow GOOGLE-SETUP.txt and run Connect-Google.cmd for mail. Use your
+own Google Desktop OAuth client. To test, email your own saved alias.
+Email Manoj saying Hello uses Gmail with subject Message. Approved
+requests go to Gmail once and can reach other email providers. Check
+Sent before repeating any uncertain request. If the grant expires,
+reconnect. Never paste OAuth files or codes into JARVIS.
+
+WHATSAPP BUSINESS CLOUD API
+If you already have an authorized Cloud API sender, quit JARVIS and
+run Start-Business.cmd from your updated installation. Enter the Meta
+phone number ID and API token privately. They are passed to this session
+in its environment. No token is saved by the launcher. Other processes
+running as you may access environment data. Do not use on a shared PC.
+A normal relaunch returns to personal drafts unless you previously
+configured the environment variables described in docs/Commands.md.
+Send Hi to Manoj on WhatsApp submits only when the review explicitly
+says Send via WhatsApp Business and shows your intended sender ID.
+This is a plain text request only. Use eligible, consenting recipients
+and check Meta's current rules, charges and messaging window. Some
+conversations require templates, which JARVIS cannot submit. Never retry
+blindly. API acceptance is not a delivery receipt. No mass sends.
+
+No test or setup command sends a real message on its own.

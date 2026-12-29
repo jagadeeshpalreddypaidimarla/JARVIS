@@ -1,0 +1,77 @@
+JARVIS 6.3 / See FIRST-STEPS.txt for installation.
+
+TRY THESE FIRST
+Type OPEN linkdin app, LinkedIn app or Open Linked In. Case, extra
+spaces and many styled Unicode letters are normalized. Confirm the
+matched name and the Windows app ID or path. Cancel if it is wrong.
+For voice use Hey Jarvis, open app LinkedIn. When Talk once is active
+you can say LinkedIn app. Use Open LinkedIn Web for the website.
+
+A simple custom name works for Store apps too. Type these separately.
+  Save app alias Jobs for LinkedIn
+  Open app Jobs
+  List app aliases
+  Forget app alias Jobs
+
+Only approve the alias after checking the match. Use Open app before
+the alias, especially if it overlaps with an existing command. Aliases
+use the local database. Enable Apps, Files and Changes to save one.
+After an app update you may need to save it again.
+
+Discovery includes Windows packaged apps, compatible Start menu and
+desktop shortcuts, App Paths entries and selected user installations.
+Common typos can lead to a proposed match. If two are close, use the
+exact name. No arbitrary shell commands or shortcut arguments run.
+Some wrappers, games and browser-installed web apps are unsupported.
+Use Add-App.cmd for a trusted main EXE in a supported install folder or
+a fixed drive's Apps, Applications, Games or PortableApps folder.
+Avoid installers and untrusted downloads. An app needs to be installed
+or registered first. V6.3 does not install missing apps by guessing.
+
+TEST THE APP FIRST
+Click Installed apps or type List installed apps. It checks packaged
+Windows apps and Start menu shortcuts to supported installed programs.
+Use Find apps for music to narrow the list. Use the exact name shown.
+Type Open app Spotify. Check the name and app ID or path and approve
+only if correct. A missing match gives suggestions without guessing.
+
+NOW TEST SPEECH
+With Whisper listening, click Talk once and say Open app Spotify.
+Compare the YOU line with the name on the list. Try Hey Jarvis, open
+app Spotify for hands-free input. To troubleshoot use Test mic for five
+seconds. For quiet or unclear speech see APPS-AND-VOICE.txt.
+If the name is often misheard, use Add-App.cmd to select the main
+installed .exe and give it an easy alias like Music. Say Open my app
+Music. This works for supported main executables under Program Files
+or %LOCALAPPDATA%\Programs. Never choose an installer from Downloads.
+For Store apps use the name from Installed apps instead.
+
+APP OR WEB
+Open WhatsApp app           Requests the installed Windows application
+Open WhatsApp Web           Requests the browser site
+Open WhatsApp               Requests the installed app in 6.3
+WhatsApp app Manoj saying Hi   Requests a draft via the registered
+                            whatsapp: handler. Requires a saved phone
+                            in Contacts.cmd. Check the actual chat and
+                            press Send yourself. Some versions may not
+                            handle the link or may choose another app.
+
+INTERACT WITH AN APP
+1. Leave the intended desktop window visible. Type List windows.
+2. Say Scan app Spotify or Scan window followed by a unique title.
+3. Review the proposed inspection. Only supported accessible buttons
+   and empty named fields are listed. If Play is listed, say Click Play.
+   For two matching labels use Press button followed by its number.
+   If a Search field is listed try Fill search field with piano.
+4. Check the approval and verify the result in the app. Scan again
+   before another action. Control lists can change or expire.
+   Use Automatic mode and allow apps, screen, controls and web for
+   cross-app input. Text may be transmitted immediately by an app.
+
+LIMITS
+This is not universal desktop control. Launching, reading the screen
+and interacting with a control are separate. Some clients use wrappers,
+required command arguments, protected screens, custom graphics or no
+accessible controls. Launch verification can also miss a window if the
+application hands off to a different program. Check the taskbar before
+trying again. No arbitrary keyboard, payment or generic Send control.
